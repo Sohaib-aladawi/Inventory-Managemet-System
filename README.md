@@ -1,12 +1,14 @@
-<img width="100%" alt="Vehicle Inventory" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:3b5bdb,100:70a5fd&height=200&section=header&text=Vehicle%20Inventory&fontSize=46&fontColor=ffffff&fontAlignY=35&desc=Warehouse%20%E2%86%92%20Trips%20%E2%86%92%20Usage&descSize=18&descAlignY=55&animation=fadeIn" />
+<img width="100%" alt="Vehicle Inventory" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:3b5bdb,100:70a5fd&height=200&section=header&text=Vehicle%20Inventory&fontSize=46&fontColor=ffffff&fontAlignY=35&desc=Warehouse%20%E2%86%92%20Trips%20%E2%86%92%20Usage&descSize=18&descAlignY=55" />
 
 <div align="center">
 
+<p>
 <img alt="Next.js 16" src="https://img.shields.io/badge/Next.js_16-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
 <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
 <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
 <img alt="Drizzle ORM" src="https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black" />
 <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+</p>
 
 <p><i>Track stock as it moves between the warehouse and field vehicles, and see exactly what each trip used.</i></p>
 
