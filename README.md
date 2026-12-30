@@ -52,10 +52,10 @@ Crews take stock out of the warehouse on a vehicle, do the job, and bring back w
 
 ```mermaid
 flowchart LR
-    A[🏬 Warehouse stock] -- start trip --> B[🚚 Items on vehicle]
-    B -- return trip --> C{Returned?}
-    C -- unused --> A
-    C -- used --> D[📊 Usage = taken − returned]
+    A[🏬 Warehouse] -- start --> B[🚚 Vehicle]
+    B -- return --> C{Used?}
+    C -- no --> A
+    C -- yes --> D[📊 Usage]
 ```
 
 ## 🛠️ Tech stack
